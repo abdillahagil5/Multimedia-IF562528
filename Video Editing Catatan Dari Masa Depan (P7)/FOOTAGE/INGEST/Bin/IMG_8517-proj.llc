@@ -1,0 +1,12 @@
+{
+  version: 2,
+  mediaFileName: 'IMG_8517.MOV',
+  cutSegments: [
+    {
+      start: 11.73,
+      end: 20.261667,
+      name: '05_DRAWING2_MEDIUM-SHOT_IP8+',
+      selected: true,
+    },
+  ],
+}

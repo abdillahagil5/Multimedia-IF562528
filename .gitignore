@@ -1,0 +1,12 @@
+# Pengecualian file video & file besar tertentu
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.mkv
+*.MKV
+*.avi
+*.AVI
+*.webm
+*.WEBM
+92204D56-E058-42BA-9E2A-D38914964810.psd

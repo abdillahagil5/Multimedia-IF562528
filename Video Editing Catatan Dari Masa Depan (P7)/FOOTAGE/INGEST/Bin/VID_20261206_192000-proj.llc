@@ -1,0 +1,12 @@
+{
+  version: 2,
+  mediaFileName: 'VID_20261206_192000.mp4',
+  cutSegments: [
+    {
+      start: 4.674057,
+      end: 17.774751,
+      name: '02_HP_MEDIUM-SHOT_F6',
+      selected: true,
+    },
+  ],
+}

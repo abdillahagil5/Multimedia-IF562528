@@ -1,0 +1,12 @@
+{
+  version: 2,
+  mediaFileName: 'IMG_7421.MOV',
+  cutSegments: [
+    {
+      start: 0,
+      end: 5.462952,
+      name: '',
+      selected: true,
+    },
+  ],
+}

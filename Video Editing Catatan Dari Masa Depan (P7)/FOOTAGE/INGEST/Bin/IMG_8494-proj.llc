@@ -1,0 +1,12 @@
+{
+  version: 2,
+  mediaFileName: 'IMG_8494.MOV',
+  cutSegments: [
+    {
+      start: 1.066667,
+      end: 7.465,
+      name: '04_CAMERA2_MEDIUM-SHOT_IP8+',
+      selected: true,
+    },
+  ],
+}

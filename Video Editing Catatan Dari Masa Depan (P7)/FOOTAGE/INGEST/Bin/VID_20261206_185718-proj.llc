@@ -1,0 +1,12 @@
+{
+  version: 2,
+  mediaFileName: 'VID_20261206_185718.mp4',
+  cutSegments: [
+    {
+      start: 0,
+      end: 6.264451,
+      name: '02_EYES_CLOSE-UP_F6',
+      selected: true,
+    },
+  ],
+}

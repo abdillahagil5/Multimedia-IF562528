@@ -1,0 +1,18 @@
+{
+  version: 2,
+  mediaFileName: 'IMG_7414.MOV',
+  cutSegments: [
+    {
+      start: 1.030372,
+      end: 9.123968,
+      name: '',
+      selected: true,
+    },
+    {
+      start: 17.554097,
+      end: 22.798212,
+      name: '',
+      selected: true,
+    },
+  ],
+}

@@ -1,0 +1,12 @@
+{
+  version: 2,
+  mediaFileName: 'IMG_8495.MOV',
+  cutSegments: [
+    {
+      start: 10.754909,
+      end: 22.861667,
+      name: '04_BICYCLE2X_EX-WIDE_IP8+',
+      selected: true,
+    },
+  ],
+}

@@ -1,0 +1,12 @@
+{
+  version: 2,
+  mediaFileName: 'IMG_8491.MOV',
+  cutSegments: [
+    {
+      start: 0,
+      end: 15.54635522578125,
+      name: '04_BICYCLE_EX-WIDE_IP8+',
+      selected: true,
+    },
+  ],
+}

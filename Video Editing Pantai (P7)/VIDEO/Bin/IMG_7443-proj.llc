@@ -1,0 +1,29 @@
+{
+  version: 2,
+  mediaFileName: 'IMG_7443.MOV',
+  cutSegments: [
+    {
+      start: 2.133333,
+      end: 8.462857,
+      name: '',
+      selected: true,
+    },
+    {
+      start: 9.598333,
+      end: 11.992486,
+      name: '',
+      selected: true,
+    },
+    {
+      start: 11.992486,
+      name: '',
+      selected: true,
+    },
+    {
+      start: 24.528333,
+      end: 27.868121,
+      name: '',
+      selected: true,
+    },
+  ],
+}

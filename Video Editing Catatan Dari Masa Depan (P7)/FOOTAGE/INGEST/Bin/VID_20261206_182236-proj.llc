@@ -1,0 +1,12 @@
+{
+  version: 2,
+  mediaFileName: 'VID_20261206_182236.mp4',
+  cutSegments: [
+    {
+      start: 4.0216561875,
+      end: 21.448833,
+      name: '02_LACI_MEDIUM-SHOT_F6',
+      selected: true,
+    },
+  ],
+}
