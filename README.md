@@ -1,4 +1,3 @@
-[readme_multimedia_if562528.md](https://github.com/user-attachments/files/36290357/readme_multimedia_if562528.md)
 # Multimedia (IF562528)
 
 Repositori terpusat seluruh tugas praktikum, proyek, materi ajar, dan dokumentasi mata kuliah **Multimedia (IF562528)** — Semester 5, Program Studi Teknik Informatika, Universitas PGRI Ronggolawe Tuban (UNIROW).
